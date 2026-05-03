@@ -12,7 +12,7 @@ job_desc = st.text_area("Paste Job Description")
 # Run only when both inputs are present
 if resume_file is not None and job_desc:
 
-    st.success("✅ File uploaded successfully")
+    st.success(" File uploaded successfully")
 
     # Extract text from PDF
     resume_text = extract_text(resume_file)
@@ -22,7 +22,7 @@ if resume_file is not None and job_desc:
 
     # Check extraction
     if resume_text is None or resume_text.strip() == "":
-        st.error("❌ Could not extract text from resume PDF. Try another file.")
+        st.error(" Could not extract text from resume PDF. Try another file.")
     else:
         # Clean text
         resume_text = text_clean(resume_text)
@@ -35,5 +35,5 @@ if resume_file is not None and job_desc:
         # Similarity score
         score = get_similarity(res_emb, jd_emb)
 
-        st.subheader("📊 Matching Score")
+        st.subheader("Matching Score")
         st.write(f"Similarity: {round(score * 100, 2)} %")
