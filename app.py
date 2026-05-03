@@ -1,7 +1,7 @@
 import streamlit as st
 from utils import extract_text, text_clean, get_embedding, get_similarity
 
-st.title("📄 Smart Resume Analyzer (NLP Project)")
+st.title("Smart Resume Analyzer (NLP Project)")
 
 # Upload resume
 resume_file = st.file_uploader("Upload Resume (PDF)", type=["pdf"])
